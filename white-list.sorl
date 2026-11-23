@@ -1,6 +1,6 @@
 [SwitchyOmega Conditions]
 ; Require: https://github.com/zero-peak/ZeroOmega
-; Update @ Sat Nov 21 17:23:45 2026
+; Update @ Mon Nov 23 21:59:46 2026
 
 ; cn域名都不走代理
 *.cn
