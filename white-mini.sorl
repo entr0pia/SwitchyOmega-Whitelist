@@ -1,6 +1,6 @@
 [SwitchyOmega Conditions]
 ; Require: https://github.com/zero-peak/ZeroOmega
-; Update @ Fri Nov 27 19:25:45 2026
+; Update @ Sun Nov 29 18:39:25 2026
 
 ; cn域名都不走代理
 *.cn
@@ -367,6 +367,7 @@ dota2.wmsj.cn
 wmsjsteam.com
 dl.steam.clngaa.com
 dl.steam.ksyna.com
+gstore.val.manlaxy.com
 st.dl.bscstorage.net
 st.dl.eccdnx.com
 st.dl.pinyuncloud.com
@@ -375,6 +376,7 @@ steampipe.steamcontent.tnkjmec.com
 steampowered.com.8686c.com
 steamstatic.com.8686c.com
 *.foxmail.com
+*.gcloudsvcs.com
 *.gtimg.com
 *.idqqimg.com
 *.igamecj.com
@@ -676,6 +678,12 @@ steamstatic.com.8686c.com
 *.zhuihd.com
 *.cmbchina.com
 *.95516.com
+cn.download.nvidia.com
+*.made-in-china.com
+*.micstatic.com
+*.focuschina.com
+*.vemic.com
+*.trademessenger.com
 fastly.jsdelivr.net
 gh-proxy.com
 ghp.ci
