@@ -1,6 +1,6 @@
 [SwitchyOmega Conditions]
 ; Require: https://github.com/zero-peak/ZeroOmega
-; Update @ Thu Dec 10 00:48:54 2026
+; Update @ Sat Dec 12 03:14:20 2026
 
 ; cn域名都不走代理
 *.cn
@@ -343,7 +343,6 @@
 *.027cloud.com
 *.027dir.com
 *.027eat.com
-*.027hpedu.com
 *.027hpit.com
 *.027htxt.com
 *.027hxzy.com
@@ -1057,7 +1056,6 @@
 *.1000my.com
 *.1000phone.com
 *.1000phone.net
-*.1000plan.org
 *.1000qm.vip
 *.1000qs.com
 *.1000su.com
@@ -1835,7 +1833,6 @@
 *.1685188.com
 *.1686888.com
 *.1688.com
-*.1688.xn--unup4y
 *.1688.xn--vhquv
 *.16885.com
 *.16886000.com
@@ -2084,7 +2081,6 @@
 *.17mqw.com
 *.17ms.com
 *.17neo.com
-*.17oh.com
 *.17ok.com
 *.17only.net
 *.17p.co
@@ -2909,7 +2905,6 @@
 *.258zw.com
 *.25992.com
 *.25az.com
-*.25dir.com
 *.25dx.com
 *.25game.com
 *.25kf.com
@@ -3439,7 +3434,6 @@
 *.350200.com
 *.3503.com
 *.35091.cc
-*.350abc.net
 *.350c.com
 *.3516w.com
 *.35195.vip
@@ -4915,7 +4909,6 @@
 *.51link.com
 *.51liucheng.com
 *.51losangeles.com
-*.51lxrc.com
 *.51lzr.com
 *.51mag.com
 *.51maiquan.com
@@ -5191,7 +5184,6 @@
 *.51zyzy.com
 *.51zzyjs.com
 *.52-ic.com
-*.52.vip
 *.520.com
 *.520.net
 *.520.skin
@@ -7176,7 +7168,6 @@
 *.800pharm.com
 *.800tuan.com
 *.800tzw.com
-*.800vdc.com
 *.800wen.com
 *.800xiaoshuo.com
 *.800xs.net
@@ -7207,7 +7198,6 @@
 *.80982.org
 *.80baicai.biz
 *.80bi.com
-*.80cz.net
 *.80data.net
 *.80day.com
 *.80dongli.com
@@ -7437,7 +7427,6 @@
 *.87131.vip
 *.87161.vip
 *.87188718.com
-*.8732365.com
 *.8756s.com
 *.875902.vip
 *.8767.com
@@ -7460,7 +7449,6 @@
 *.87yy.com
 *.88-z.com
 *.88.com
-*.880.net
 *.8800.org
 *.880022.com
 *.880331.net
@@ -8291,7 +8279,6 @@
 *.987you.com
 *.98809.com
 *.98892.com
-*.988dns.com
 *.988sl.com
 *.9891.com
 *.989198.com
@@ -9036,7 +9023,6 @@
 *.adjdds.com
 *.adjucai.com
 *.adjwl.com
-*.adjyc.com
 *.adkjpx.com
 *.adkwai.com
 *.adl163.com
@@ -10081,7 +10067,6 @@
 *.aixin-life.net
 *.aixinmusic.com
 *.aixinwechat.com
-*.aixinwu.org
 *.aixiu.net
 *.aixiuyingyu.com
 *.aixq.cc
@@ -10092,7 +10077,6 @@
 *.aixue.net
 *.aixuebanban.com
 *.aixueche.com
-*.aixuedai.com
 *.aixuejun.com
 *.aixuekku.com
 *.aixuetang.com
@@ -10124,7 +10108,6 @@
 *.aiyong.work
 *.aiyongaiwan.com
 *.aiyoubucuo.com
-*.aiyoumi.com
 *.aiyouxi.com
 *.aiyouzj.com
 *.aiyoweia.com
@@ -10620,7 +10603,6 @@
 *.allmei.com
 *.allnow.com
 *.alloyteam.com
-*.allpay.xin
 *.allpayx.com
 *.allpku.com
 *.allposs.com
@@ -11548,7 +11530,6 @@
 *.aqd-tv.com
 *.aqdcdn.com
 *.aqdesk.com
-*.aqdstatic.com
 *.aqdtgc.com
 *.aqee.net
 *.aqfen.com
@@ -12011,7 +11992,6 @@
 *.atzjg.net
 *.atzlinux.com
 *.atzuche.com
-*.au-daiwa.shop
 *.aube-archi.com
 *.aubemobile.com
 *.aubor-ind.com
@@ -12574,7 +12554,6 @@
 *.b93a0ccdfcd1d26c.com
 *.b9ad.com
 *.b9bdc7d62dfb0e5e.com
-*.b9noqayb1s.work
 *.ba-hospital.com
 *.ba1400.com
 *.ba20db47708bc51f.com
@@ -13345,7 +13324,6 @@
 *.baozy.com
 *.baping.com
 *.baqi28.com
-*.baqiu.com
 *.barjiang.com
 *.barlosi.com
 *.barman.vip
@@ -14456,7 +14434,6 @@
 *.bifiv.com
 *.big-bit.com
 *.big-shanghai.com
-*.bigaaa.net
 *.bigaka.com
 *.bigan.net
 *.bigbaicai.com
@@ -15402,6 +15379,7 @@
 *.bjxzlou.com
 *.bjyah.com
 *.bjyald.com
+*.bjybzjx.com
 *.bjyc.online
 *.bjycwa.com
 *.bjycxh.com
@@ -15663,6 +15641,7 @@
 *.bluetowngroup.com
 *.bluetrum.com
 *.bluewhaleremote.com
+*.blueyeeeee.xyz
 *.bluezz.net
 *.blwire.com
 *.blxfc.com
@@ -17299,7 +17278,6 @@
 *.can-lead.com
 *.can.tv
 *.cana.space
-*.canaan-creative.com
 *.canaanmt.com
 *.canalmuseum.net
 *.canasy.com
@@ -17616,7 +17594,6 @@
 *.cbd-china.com
 *.cbd0512.com
 *.cbd263.com
-*.cbdcn.com
 *.cbdio.com
 *.cbdstest.download.prss.microsoft.com
 *.cbdz13.com
@@ -20594,7 +20571,6 @@
 *.chinauwei.com
 *.chinava.net
 *.chinavalin.com
-*.chinavas.com
 *.chinavcpe.com
 *.chinavfx.net
 *.chinavideo.org
@@ -21597,7 +21573,6 @@
 *.cleverschool.com
 *.clewm.net
 *.clfcgc.com
-*.clfdked.icu
 *.clfile.com
 *.clfzsn.com
 *.clgcxs.com
@@ -22819,7 +22794,6 @@
 *.cnszjlt.com
 *.cnszxw.com
 *.cnszyzz.com
-*.cntagore.com
 *.cntaiping.com
 *.cntally.com
 *.cntangka.com
@@ -23159,7 +23133,6 @@
 *.colinker.com
 *.colipu.com
 *.collaborate.download.prss.microsoft.com
-*.collaborateppe.download.prss.microsoft.com
 *.collect-med.com
 *.college-ing.com
 *.college.globalsign.com
@@ -24249,7 +24222,6 @@
 *.crazymoneys.com
 *.crazyones.world
 *.crazyphper.com
-*.crazypm.com
 *.crazyrtc.com
 *.crazywong.com
 *.crbbg.com
@@ -25479,7 +25451,6 @@
 *.d8th.com
 *.d99net.net
 *.d9b5cc7f82ccfc18.com
-*.d9j8.com
 *.d9js.com
 *.d9k99.com
 *.d9ym.com
@@ -27529,6 +27500,7 @@
 *.discuzfans.net
 *.discuzlab.com
 *.disenjn.com
+*.dishang.com
 *.dishen.com
 *.dishuge.com
 *.dishuizhijia.com
@@ -28457,7 +28429,6 @@
 *.douyabo.com
 *.douyadaili.com
 *.douyin.com
-*.douyin766.com
 *.douyinact.com
 *.douyinact.net
 *.douyincdn.com
@@ -30399,7 +30370,6 @@
 *.ejoy365hk.com
 *.ejrfood.com
 *.ejsoon.win
-*.ejtsyc.com
 *.eju.com
 *.ejuhome.com
 *.ejustcn.com
@@ -31342,7 +31312,6 @@
 *.ewu.cc
 *.ewuzhen.com
 *.ewytek.com
-*.ewzqsyuc.link
 *.ex-silver.com
 *.ex-starch.com
 *.ex360.com
@@ -31871,7 +31840,6 @@
 *.faniuwenda.com
 *.fanjianhome.com
 *.fanjinyan.com
-*.fanjunyang.zone
 *.fankebang.com
 *.fankhome.com
 *.fankuweb.com
@@ -33811,7 +33779,6 @@
 *.ftp.pet
 *.ftsafe.com
 *.ftsfund.com
-*.ftsup.com
 *.ftswcc.com
 *.fttrs.com
 *.ftuan.com
@@ -34456,7 +34423,6 @@
 *.gai.net
 *.gaiamount.com
 *.gaiaworkforce.com
-*.gaibang365.com
 *.gaibar.com
 *.gaibieshu.net
 *.gaicas.com
@@ -34875,7 +34841,6 @@
 *.gccmgw.com
 *.gccrcw.com
 *.gcdcrs.com
-*.gcexlab3.com
 *.gcgd.net
 *.gchao.com
 *.gchbs.com
@@ -35419,7 +35384,6 @@
 *.gdzqrz.com
 *.gdzrlj.com
 *.gdzs2018.cc
-*.gdzs2018.vip
 *.gdzskj.tech
 *.gdzsxx.com
 *.gdztbz.com
@@ -35763,7 +35727,6 @@
 *.gfnormal05ap.com
 *.gfnormal05aq.com
 *.gfnormal05ar.com
-*.gfnormal06ai.com
 *.gfnormal06as.com
 *.gfnormal06at.com
 *.gfnormal07ac.com
@@ -35955,7 +35918,6 @@
 *.ghoxz.com
 *.ghparking.com
 *.ghpepower.com
-*.ghproxy.cc
 *.ghpym.com
 *.ghrepower.com
 *.ghrlib.com
@@ -38118,7 +38080,6 @@
 *.gxawjmy.com
 *.gxaxjy.com
 *.gxaxpc.com
-*.gxb.icu
 *.gxbaichen.com
 *.gxbaidu.net
 *.gxbaidutg.com
@@ -39488,7 +39449,6 @@
 *.gxxyhwhcb.com
 *.gxxyrbc.com
 *.gxxyybc.com
-*.gxxyydl.com
 *.gxxyzx.com
 *.gxxzbjy.com
 *.gxxzbzh.com
@@ -40542,7 +40502,6 @@
 *.haha33.com
 *.haha360.com
 *.haha365.com
-*.haha9911.com
 *.hahack.com
 *.hahaertong.com
 *.hahait.com
@@ -40881,7 +40840,6 @@
 *.handfree.work
 *.handone.com
 *.handongkj.com
-*.handongruanjian.com
 *.handpk.com
 *.handsfree.work
 *.handu.com
@@ -41739,7 +41697,6 @@
 *.hbnz.net
 *.hbomick.com
 *.hbooker.com
-*.hboxs.com
 *.hbpangu.net
 *.hbpch.com
 *.hbpengxi.com
@@ -41765,7 +41722,6 @@
 *.hbrcxcl.com
 *.hbrdt.com
 *.hbrebond.com
-*.hbrfxh.com
 *.hbriso.com
 *.hbrmhospital.com
 *.hbrsks.co
@@ -44086,7 +44042,6 @@
 *.hojonn.com
 *.hok5v5.com
 *.hokai.com
-*.hokori.online
 *.hokparts.com
 *.holder-pharm.com
 *.holdhr.com
@@ -45180,7 +45135,6 @@
 *.huajianmed.com
 *.huajiantong.com
 *.huajiao.com
-*.huajiaow.com
 *.huajiaowu.com
 *.huajicnc.com
 *.huajieai.com
@@ -46864,7 +46818,6 @@
 *.hzins.net
 *.hzj7.com
 *.hzjbzg.com
-*.hzjcbg.com
 *.hzjcp.com
 *.hzjcqczl.com
 *.hzjcxh.com
@@ -47788,7 +47741,6 @@
 *.idianchou.com
 *.idianfa.com
 *.idiankj.com
-*.idianshijia.com
 *.idiaoyan.com
 *.idigi.net
 *.idingju.com
@@ -48261,7 +48213,6 @@
 *.ijunxun.com
 *.ijuzhong.com
 *.ijzhang.com
-*.ik123.com
 *.ik3cloud.com
 *.ikafan.com
 *.ikahe.com
@@ -49064,7 +49015,6 @@
 *.iotyeas.com
 *.iotyes.com
 *.iouluo.com
-*.ioxunyun.com
 *.ip-guard.net
 *.ip-soc.com
 *.ip.plus
@@ -49171,7 +49121,6 @@
 *.ipplus360.com
 *.ippsport.com
 *.ippzone.com
-*.ipr007.com
 *.ipr114.net
 *.ipr123.com
 *.iprabc.com
@@ -50178,7 +50127,6 @@
 *.jcbmt.com
 *.jccchina.com
 *.jccinema.com
-*.jccjtwl.com
 *.jccpay.com
 *.jccsoc.com
 *.jccug.com
@@ -50567,7 +50515,6 @@
 *.jfagroup.com
 *.jfapp.net
 *.jfbcb.com
-*.jfbuilding.com
 *.jfchinese.com
 *.jfcjt.com
 *.jfcoo.com
@@ -51368,7 +51315,6 @@
 *.jikexueyuan.com
 *.jikipedia.com
 *.jikstatic.com
-*.jikuai.work
 *.jilailawyer.com
 *.jilaoshi.com
 *.jili20.com
@@ -52324,7 +52270,6 @@
 *.jknanotech.com
 *.jkouu.com
 *.jkpan.cc
-*.jkpj.com
 *.jkqdl.com
 *.jkt-tencentclb.cloud
 *.jkt-tencentclb.com
@@ -53218,7 +53163,6 @@
 *.jsjdzf.com
 *.jsjeda.com
 *.jsjform.com
-*.jsjfz.com
 *.jsjgbxg.com
 *.jsjgtz.com
 *.jsjhtz.com
@@ -55653,7 +55597,6 @@
 *.kjycx.com
 *.kjyicdn.com
 *.kjykcdn.com
-*.kjyun123.com
 *.kjzhan.com
 *.kjzj.com
 *.kjzx.net
@@ -56872,7 +56815,6 @@
 *.laimaidi.com
 *.lainzy.net
 *.laiqi.net
-*.laiqm.com
 *.laiqukankan.com
 *.laird-tek.com
 *.laisai.com
@@ -56903,6 +56845,7 @@
 *.laizi.net
 *.lajoson.com
 *.lakala.com
+*.lakecn.com
 *.lalaba.com
 *.lalavision.com
 *.lalawaimai.com
@@ -57200,7 +57143,6 @@
 *.laomaotao.net
 *.laomaotao.org
 *.laomaotaopan.com
-*.laomatou.com
 *.laomo.me
 *.laomoe.com
 *.laomu.net
@@ -59050,7 +58992,6 @@
 *.liunian.info
 *.liunianbanxia.com
 *.liunn.com
-*.liurq.com
 *.liushen.fun
 *.liushidong.com
 *.liushuishiyin.com
@@ -59238,7 +59179,6 @@
 *.ljkangyang.com
 *.ljkfdx.com
 *.ljlcd.com
-*.ljlmdns.com
 *.ljlqw.com
 *.ljmeng.site
 *.ljmyy120.com
@@ -59417,7 +59357,6 @@
 *.lnldsw.com
 *.lnlon-zdh.com
 *.lnlotto.com
-*.lnme1q1qa.com
 *.lnmtc.com
 *.lnmu3h.com
 *.lnnoo.com
@@ -59507,7 +59446,6 @@
 *.logodao.com
 *.logodashi.com
 *.logohhh.com
-*.logoly.pro
 *.logoqq.com
 *.logory.com
 *.logosheji.com
@@ -59940,7 +59878,6 @@
 *.lsit.net
 *.lsjgcx.com
 *.lsjiancai.com
-*.lsjkj.com
 *.lsjlp8.com
 *.lsjnwxly.com
 *.lsjo.com
@@ -60328,7 +60265,6 @@
 *.luxtarget.com
 *.luxuanart.com
 *.luxuqing.com
-*.luxury2008.com
 *.luxurybrandmall.com
 *.luxurychina.org
 *.luxurymany.com
@@ -61590,7 +61526,6 @@
 *.mashangshijie.com
 *.mashangxue123.com
 *.mashiro.me
-*.mashrabiya-screen.com
 *.masikkk.com
 *.masjfc.com
 *.masjinquan.com
@@ -62492,7 +62427,6 @@
 *.metroshield.com
 *.metrowatch.net
 *.metstr.com
-*.metword.co
 *.meu95otw4967t.com
 *.meuicat.com
 *.meutu.com
@@ -62762,7 +62696,6 @@
 *.microdiode.com
 *.microdreams.com
 *.microfotos.com
-*.microfountain.com
 *.micronetpay.com
 *.microrui.net
 *.microsate.com
@@ -62990,7 +62923,6 @@
 *.mineharmony.cc
 *.minei.com
 *.minekuai.com
-*.mineplugin.org
 *.minerhome.com
 *.mineru.net
 *.minesage.com
@@ -63949,7 +63881,6 @@
 *.mounriver.com
 *.mountor.net
 *.mounui.com
-*.mousesquadca.org
 *.mousycoder.com
 *.moutaichina.com
 *.mova-tech.com
@@ -64094,7 +64025,6 @@
 *.msd-facing.com
 *.msddp.com
 *.msdkpass.com
-*.msdn.download.prss.microsoft.com
 *.msdnwogaosuni.com
 *.msdnxitong.com
 *.msdpmarathon.com
@@ -65377,7 +65307,6 @@
 *.ncwsxh.org
 *.ncwsxx.com
 *.ncxhrc.com
-*.ncxinshou.com
 *.ncxuw.com
 *.ncyscb.com
 *.ncyunqi.com
@@ -65463,7 +65392,6 @@
 *.neitui.com
 *.neituixiaowangzi.com
 *.neixiong8.net
-*.neko.pub
 *.nekoarch.cc
 *.nellit.info
 *.nellit.net
@@ -66676,7 +66604,6 @@
 *.nmpfkj.com
 *.nmrdata.com
 *.nmslwsnd.com
-*.nmt2.com
 *.nmufh.com
 *.nmvps.com
 *.nmwbk.com
@@ -67378,7 +67305,6 @@
 *.nuanxinhm.com
 *.nuanyuehanxing.com
 *.nubb.com
-*.nubia.cc
 *.nubia.com
 *.nubia.mobi
 *.nucc.com
@@ -67692,7 +67618,6 @@
 *.ocr.lenovo.com
 *.ocsjs.com
 *.ocsp.globalsign.com
-*.ocsp.us.cdnetworks.com
 *.ocsp2.globalsign.com
 *.ocssaas.com
 *.oct-asia.com
@@ -68854,7 +68779,6 @@
 *.pan-good.com
 *.pan-ics.com
 *.pan-key.com
-*.pan131.com
 *.pan8.net
 *.panabit.com
 *.panaihua.com
@@ -69054,7 +68978,6 @@
 *.parsein.com
 *.partinchina.com
 *.partner-group.com
-*.partner.cdnetworks.com
 *.partnerboost.com
 *.party68.com
 *.pasertech.com
@@ -69203,7 +69126,6 @@
 *.pcsfc.com
 *.pcshou.com
 *.pct86.com
-*.pctutu.net
 *.pctvx.com
 *.pcw365.com
 *.pcwatch.com
@@ -70311,7 +70233,6 @@
 *.pp1o.com
 *.pp25.com
 *.pp250.com
-*.pp30.com
 *.pp365.com
 *.pp373.com
 *.pp51.com
@@ -70366,7 +70287,6 @@
 *.pppet.net
 *.pppie.com
 *.pppiii.com
-*.pppoevps.com
 *.ppppic.com
 *.ppppoints.com
 *.ppqrrs.com
@@ -72188,7 +72108,6 @@
 *.qiyuanai.com
 *.qiyuange.com
 *.qiyuanxuetang.net
-*.qiyucloud.com
 *.qiyuebio.com
 *.qiyuesuo.com
 *.qiyujiasu.com
@@ -73900,7 +73819,6 @@
 *.reconova.com
 *.recordpharm.com
 *.recovery-soft.com
-*.recovery-transfer.com
 *.recoye.com
 *.recuvachina.com
 *.recycle366.com
@@ -74540,7 +74458,6 @@
 *.rollupjs.com
 *.rom100.com
 *.romantic-ltd.com
-*.romantic214.com
 *.romens.cloud
 *.romhui.com
 *.romielf.com
@@ -74762,7 +74679,6 @@
 *.rslg-china.com
 *.rsm.download.prss.microsoft.com
 *.rsmods.cc
-*.rsmods.me
 *.rsmods.net
 *.rsnschina.com
 *.rsplcdcs.com
@@ -74824,7 +74740,6 @@
 *.rtxuc.com
 *.rtyxpt.com
 *.rtyy.com
-*.ru5sq.com
 *.ruan.cloud
 *.ruanchaomin.com
 *.ruanduo.com
@@ -75495,7 +75410,6 @@
 *.sanlianpump.com
 *.sanligm.com
 *.sanlitowel.com
-*.sanliwenhua.com
 *.sanlovalve.com
 *.sanmanuela.com
 *.sanmanuela.net
@@ -78139,7 +78053,6 @@
 *.shhyhy.com
 *.shhzcj.com
 *.shi-ming.com
-*.shiabank.com
 *.shianzhixuan.com
 *.shibaili.com
 *.shibangchina.com
@@ -78451,7 +78364,6 @@
 *.shjyou.com
 *.shjyyx.com
 *.shjzfs.com
-*.shjzfutures.com
 *.shjzzjf.net
 *.shkaihang.com
 *.shkamoer.com
@@ -79754,7 +79666,6 @@
 *.siomxity.net
 *.sipai.com
 *.sipaphoto.com
-*.sipatsaw.com
 *.sipcdc.com
 *.sipco.com
 *.sipedu.net
@@ -82130,7 +82041,6 @@
 *.suoluomei.com
 *.suorang.com
 *.suosihulian.com
-*.suotn.com
 *.suoxin5.com
 *.suoyiren.com
 *.supafa.com
@@ -82234,7 +82144,6 @@
 *.surely.cool
 *.surerp.com
 *.surface-microsoftstore.com
-*.surface.download.prss.microsoft.com
 *.surface.downloads.prss.microsoft.com
 *.surfacetreatmentgroup.com
 *.surfcg.com
@@ -82426,7 +82335,6 @@
 *.swordofmorning.com
 *.swords.center
 *.swordtt.com
-*.swpubar.com
 *.swq242xc54.com
 *.swrjzxw.com
 *.swsbw.com
@@ -83536,7 +83444,6 @@
 *.szstariver.com
 *.szstartec.com
 *.szsti.org
-*.szstndzsw.com
 *.szstyle.cc
 *.szsuanli.com
 *.szsunwin.com
@@ -83558,6 +83465,7 @@
 *.sztalent.org
 *.sztanzo.com
 *.sztara.com
+*.sztbkj.com
 *.sztc.com
 *.sztd123.com
 *.szte.com
@@ -84190,7 +84098,6 @@
 *.taomanhua.com
 *.taomee.com
 *.taomeixie.com
-*.taomike.com
 *.taoming.com
 *.taomingshi.com
 *.taomingyan.com
@@ -84327,7 +84234,6 @@
 *.tazts.com
 *.tb-whatsapp.com
 *.tb.biz
-*.tb4gv2cp5z.com
 *.tb58.net
 *.tbaas.tech
 *.tbadc.com
@@ -85126,7 +85032,6 @@
 *.test-cignacmb.com
 *.test-relay-service.djicdn.com
 *.test.codata.lenovo.com
-*.test.qi.lenovo.com
 *.testbird.com
 *.testcoo.com
 *.testeb.com
@@ -86404,7 +86309,6 @@
 *.togocareer.com
 *.togogo.net
 *.togoo.com
-*.tohfox.com
 *.tohosting.com
 *.tohosting.net
 *.tohours.com
@@ -87964,7 +87868,6 @@
 *.tyread.com
 *.tysih.com
 *.tysj365.com
-*.tyst.cc
 *.tyszy.com
 *.tyt.net
 *.tytgigty.com
@@ -88406,7 +88309,6 @@
 *.uitab.com
 *.uitool.net
 *.uiu.cc
-*.uiwow.com
 *.ujakn.com
 *.ujia007.com
 *.ujian.cc
@@ -88432,7 +88334,6 @@
 *.ukin-tech.com
 *.ukingtech.com
 *.ukluhu.com
-*.ukongm.com
 *.ukonline2000.com
 *.ukoo.net
 *.ukosgolfcart.com
@@ -88719,7 +88620,6 @@
 *.upanshadu.com
 *.upantool.com
 *.upashance.com
-*.upbiao.com
 *.upbz.net
 *.upcave.com
 *.upcd.org
@@ -88782,7 +88682,6 @@
 *.upxuan.com
 *.upyun.com
 *.upzxt.com
-*.upzxt.net
 *.uq-express.com
 *.uqbike.com
 *.uqche.com
@@ -89123,7 +89022,6 @@
 *.v78q.com
 *.v84tz11w7.com
 *.v8gb.com
-*.v977.com
 *.v9b5n91.com
 *.va-etong.com
 *.vaakwe.com
@@ -90968,7 +90866,6 @@
 *.wdfxw.net
 *.wdgf.com
 *.wdghy.com
-*.wdiyi.com
 *.wdj21.com
 *.wdjimg.com
 *.wdjiyili.com
@@ -91713,7 +91610,6 @@
 *.wenryxu.com
 *.wensang.com
 *.wenshaktv.com
-*.wenshannet.com
 *.wenshen.net
 *.wenshendaka.com
 *.wenshenxiu.com
@@ -92233,7 +92129,6 @@
 *.whpu.lenovo.com
 *.whpx.net
 *.whqcbj.com
-*.whqcpx.com
 *.whqcst.com
 *.whqianxing.com
 *.whqjjt.com
@@ -92893,7 +92788,6 @@
 *.wmidgroup.com
 *.wmimg.com
 *.wming.com
-*.wmintl.com
 *.wmiyx.com
 *.wmjk.net
 *.wmjrc.com
@@ -93187,7 +93081,6 @@
 *.workbuddy.ai
 *.workbuddy.host
 *.workbuddy.link
-*.workchat.com
 *.workec.com
 *.workehr.com
 *.workerman.net
@@ -93213,7 +93106,6 @@
 *.worldpathclinic.com
 *.worldpowerliftingchina.com
 *.worldrobotconference.com
-*.worldsteel.net
 *.worldwarner.com
 *.worldwayhk.com
 *.worldwu.com
@@ -93432,7 +93324,6 @@
 *.wshbzc.com
 *.wshengda2009.com
 *.wshenm.com
-*.wshifen.com
 *.wshili.com
 *.wshost.cc
 *.wshoto.com
@@ -95168,7 +95059,6 @@
 *.xiangpi.com
 *.xiangqiai.com
 *.xiangqianpos.com
-*.xiangqigame.com
 *.xiangqin7.com
 *.xiangqishan.com
 *.xiangqu.com
@@ -95276,7 +95166,6 @@
 *.xianyuyouxi.com
 *.xianzhanget.com
 *.xianzhi.net
-*.xianzhice.com
 *.xianzhid.com
 *.xianzhongwang.com
 *.xianzidaer.com
@@ -95449,7 +95338,6 @@
 *.xiaoji001.com
 *.xiaojiaokeji.com
 *.xiaojiaoyar.com
-*.xiaojiaoyu.com
 *.xiaojiaoyu100.com
 *.xiaojing.work
 *.xiaojing360.com
@@ -96145,7 +96033,6 @@
 *.xingtangzp.com
 *.xingtu.com
 *.xingtui520.com
-*.xinguad.com
 *.xinguangjian.com
 *.xinguge.com
 *.xinguida.com
@@ -96981,7 +96868,6 @@
 *.xmfish.com
 *.xmfls.net
 *.xmfunny.com
-*.xmfxgjzx.com
 *.xmgd.com
 *.xmgps.com
 *.xmgsd.com
@@ -97159,7 +97045,6 @@
 *.xn--9wy264ea.xn--6qq986b3xl
 *.xn--api-ot5f948r.xn--3ds443g
 *.xn--app-z69er1jg6opx1e.xn--5tzm5g
-*.xn--b0t462i.com
 *.xn--b0tp7p3met2a.com
 *.xn--b0tp7p3met2a.net
 *.xn--bjq584at06c.shop
@@ -97275,7 +97160,6 @@
 *.xn--tfr181fg2az43a.com
 *.xn--tkr55q2oa097dyxe209c.com
 *.xn--tlq092au7hsi3a.com
-*.xn--tlqz3aj77agil76ww4ni2k.com
 *.xn--tqq89g2tjj5x8xs.com
 *.xn--uis47lp2cp2g.xn--3bst00m
 *.xn--vcsu51b3zccpm.com
@@ -98460,7 +98344,6 @@
 *.xzgtjt.com
 *.xzgxwq.com
 *.xzhclub.com
-*.xzhh966888.com
 *.xzhhbfesco.com
 *.xzhichang.com
 *.xzhizao.com
@@ -100216,7 +100099,6 @@
 *.yingyuxiaoshuo.com
 *.yingzhantong.com
 *.yingzhongshare.com
-*.yingzicms.com
 *.yingzt.com
 *.yinhai.com
 *.yinhang123.net
@@ -101998,7 +101880,6 @@
 *.yu-electronics.net
 *.yu163.com
 *.yu4l.com
-*.yu7l.com
 *.yu7s.com
 *.yuaigongwu.com
 *.yuaiweiwu.com
@@ -102233,7 +102114,6 @@
 *.yuetu.tech
 *.yuetuvip.com
 *.yuetuvip.net
-*.yuewanggd.com
 *.yuewei007.com
 *.yueweimusic.com
 *.yuewen.com
@@ -104261,7 +104141,6 @@
 *.zgxmlsp.com
 *.zgxnnews.com
 *.zgxrjy.com
-*.zgxsczdldak.com
 *.zgxue.com
 *.zgxytc.com
 *.zgxzhjx.com
@@ -104656,7 +104535,6 @@
 *.zhenggui.com
 *.zhengguzhishen.com
 *.zhenghai-ht.com
-*.zhenghangplc.com
 *.zhenghangyq.net
 *.zhenghe.biz
 *.zhenghewuye.com
@@ -104685,7 +104563,6 @@
 *.zhengwutong.com
 *.zhengxiaoling.com
 *.zhengxinbao.com
-*.zhengxing021.com
 *.zhengxingzhijia.com
 *.zhengyang-tek.com
 *.zhengyaokeji.net
@@ -105404,7 +105281,6 @@
 *.zhongzhenjiaoyu.com
 *.zhongzhensen.com
 *.zhongzhi-faqian.com
-*.zhongzhide.com
 *.zhongzhifaqian.com
 *.zhongzhiiov.com
 *.zhongzhilin.com
